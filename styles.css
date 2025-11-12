@@ -286,3 +286,60 @@ footer{
 
 
 
+
+
+
+/* Medium Screens (Tablets) */
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-image img {
+    width: 80%;
+  }
+
+  .hero-content {
+    align-items: center;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .features {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .feature {
+    width: 45%;
+  }
+
+  .menu h2 {
+    font-size: 28px;
+  }
+
+  .grid {
+    grid-template-areas:
+      "I1 I1 I2"
+      "I1 I1 I3"
+      "I4 I5 I6"
+      "I7 I7 I7";
+  }
+
+  .footer-container {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+}
+
+
+
+
+
+
+
